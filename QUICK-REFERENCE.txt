@@ -1,0 +1,54 @@
+==========================================
+CLAUDE-NIM QUICK REFERENCE
+==========================================
+
+DAILY STARTUP:
+--------------
+1. cd "D:\CLAUDE CODE FREE"
+2. .\start-litellm.ps1  (keep open)
+3. claude-nim           (new window)
+
+MODEL SWITCHING:
+----------------
+/model claude-opus-4-6      → GLM-5 (Best)
+/model claude-sonnet-4-6    → MiniMax (Fast)
+/model claude-haiku-4-5     → Qwen (Coding)
+/model claude-sonnet-4-5    → Nemotron (Alt)
+
+TROUBLESHOOTING:
+----------------
+claude-nim not found?
+  → . $PROFILE
+
+Connection refused?
+  → Start proxy first
+
+Rate limited?
+  → Wait 10-20 seconds
+
+UPDATE API KEY:
+---------------
+Edit: start-litellm.ps1 (line 9)
+
+UPDATE DEFAULT MODEL:
+---------------------
+Edit: notepad $PROFILE
+Change: $env:ANTHROPIC_MODEL = "..."
+Reload: . $PROFILE
+
+ADD NEW MODEL:
+--------------
+1. Edit config.yaml
+2. Add under model_list:
+   - model_name: custom-name
+     litellm_params:
+       model: nvidia_nim/provider/model
+       api_key: os.environ/NVIDIA_NIM_API_KEY
+3. Restart proxy
+4. Use: /model custom-name
+
+HEALTH CHECK:
+-------------
+curl http://localhost:4000/health
+
+==========================================

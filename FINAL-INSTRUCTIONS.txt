@@ -1,0 +1,30 @@
+====================================
+FINAL SETUP - RUN THIS ONCE
+====================================
+
+Step 1: Run cleanup.bat to remove old files
+Step 2: You're done!
+
+====================================
+YOUR FINAL FILES
+====================================
+
+Keep these 3 files:
+  - config.yaml           (Model configuration)
+  - start-litellm.ps1     (Proxy launcher)
+  - README.md             (Full documentation)
+
+Delete everything else (or run cleanup.bat)
+
+====================================
+HOW TO USE DAILY
+====================================
+
+Window 1:
+  cd "D:\CLAUDE CODE FREE"
+  .\start-litellm.ps1
+
+Window 2:
+  claude-nim
+
+====================================

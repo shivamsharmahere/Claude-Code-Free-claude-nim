@@ -1,0 +1,27 @@
+model_list:
+  - model_name: claude-opus-4-6
+    litellm_params:
+      model: nvidia_nim/z-ai/glm5                    # BEST OVERALL for Claude Code
+      api_key: os.environ/NVIDIA_NIM_API_KEY
+
+  - model_name: claude-sonnet-4-6
+    litellm_params:
+      model: nvidia_nim/minimaxai/minimax-m2.5      # Your current fast model
+      api_key: os.environ/NVIDIA_NIM_API_KEY
+
+  - model_name: claude-haiku-4-5
+    litellm_params:
+      model: nvidia_nim/qwen/qwen3.5-122b-a10b      # Strongest pure coding
+      api_key: os.environ/NVIDIA_NIM_API_KEY
+
+
+  - model_name: claude-sonnet-4-5
+    litellm_params:
+      model: nvidia_nim/nvidia/nemotron-3-super-120b-a12b
+      api_key: os.environ/NVIDIA_NIM_API_KEY
+
+litellm_settings:
+  drop_params: true
+
+general_settings:
+  master_key: "sk-litellm-local"
